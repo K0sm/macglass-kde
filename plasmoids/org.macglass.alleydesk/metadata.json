@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "MacGlass"
+      }
+    ],
+    "Category": "Date and Time",
+    "Description": "Alley: desktop column in liquid glass (clock, weather + 3 days, agenda from ICS calendar feeds, system rings, now playing)",
+    "Icon": "view-calendar-day",
+    "Id": "org.macglass.alleydesk",
+    "License": "GPL-3.0-or-later",
+    "Name": "Alley Desk Column",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,15 @@
+singleton Theme 1.0 Theme.qml
+singleton Weather 1.0 Weather.qml
+singleton SysStats 1.0 SysStats.qml
+singleton Media 1.0 Media.qml
+SystemClock 1.0 SystemClock.qml
+RollDigit 1.0 RollDigit.qml
+VisorRail 1.0 VisorRail.qml
+VisorBlade 1.0 VisorBlade.qml
+Sym 1.0 Sym.qml
+VText 1.0 VText.qml
+Slider 1.0 Slider.qml
+RoundIconButton 1.0 RoundIconButton.qml
+Fx 1.0 Fx.qml
+Spatial 1.0 Spatial.qml
+FxColor 1.0 FxColor.qml
